@@ -15,13 +15,13 @@
     {
       "name": "ProsperoMgr",
       "filename": "ProsperoMgr.elf",
-      "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf",
+      "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.2/ProsperoMgr.elf",
       "description": "All-in-one manager for your PS5",
-      "version": "v1.2.1",
+      "version": "v1.2.2",
       "category": "Utilities & Tools",
-      "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
+      "checksum": "642e132dbd4323a259a42278d32fd4f6ff8d3d74058b339ac689b5df998fb1b1",
       "source": "https://github.com/notmaj0r/ProsperoMgr/releases",
-      "last_update": "2026-11-15"
+      "last_update": "2026-12-27"
     },
     {
       "name": "TabShifter",
